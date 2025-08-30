@@ -1,0 +1,10 @@
+{
+    "api_key": "AIzaSyBRZPiPYDV5btKSQ2vOKw_5p09BO_AsL7o",
+    "tool_name": "WebGen",
+    "version": "4.0.0",
+    "author": "SinisterX",
+    "website": "https://github.com/sinister-x/webgen",
+    "debug_mode": false,
+    "default_output_dir": "./generated_projects",
+    "css_preprocessor": "none" 
+}
